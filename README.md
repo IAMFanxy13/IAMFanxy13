@@ -1,3 +1,24 @@
+<div align="center">
+  <table>
+    <tr>
+      <td width="32%" align="center">
+        <img src="assets/xinyu-fan-profile.jpg" width="230" alt="Xinyu Fan" />
+      </td>
+      <td width="68%" align="left">
+        <h2>🛠️ Building ideas into machines</h2>
+        <p><b>Robotics · Mechanical Design · Embodied Intelligence · Entrepreneurship</b></p>
+        <p>I turn engineering ideas into physical systems — from CAD and mechanisms to control, integration, testing, and real prototypes.</p>
+        <p>🎓 Intelligent Manufacturing Engineering @ XJTLU<br />
+        🚀 Founder & Project Lead of <a href="https://uiea-thirdhand.com/">ThirdHand</a><br />
+        📍 Suzhou / Taicang, China</p>
+        <p><i>From CAD to control, from prototype to proof.</i></p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
 # 👋 Hi, I'm Xinyu Fan
 
 ### 🤖 Robotics Engineer | 🦾 Product Builder | 🚀 Founder and Project Lead
