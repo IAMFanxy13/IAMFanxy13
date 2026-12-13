@@ -1,27 +1,11 @@
-~~~text
-╔══════════════════════════════════════════════════════════════╗
-║  xinyu@robotics:~$ neofetch                                 ║
-║                                                              ║
-║   XX   XX  III  NN   NN  YY   YY  UU   UU                   ║
-║    XX XX    I   NNN  NN   YY YY   UU   UU                   ║
-║     XXX     I   NN N NN    YYY    UU   UU                   ║
-║    XX XX    I   NN  NNN     Y     UU   UU                   ║
-║   XX   XX  III  NN   NN     Y     UUUUUUU                   ║
-║                                                              ║
-║  NAME       Xinyu Fan                                        ║
-║  ROLE       Robotics builder · Product developer             ║
-║  FOCUS      Mechanical design · Motion control               ║
-║             Embodied intelligence · Entrepreneurship          ║
-║  PROJECTS   ThirdHand · FunJourney · UIEA                   ║
-║  STACK      SolidWorks · ROS 2 · Python · C/C++ · MATLAB    ║
-║  PIPELINE   CAD → prototype → integration → test             ║
-║  STATUS     Building physical systems that can be tested.   ║
-║                                                              ║
-║  xinyu@robotics:~$ echo "Build. Test. Measure. Improve."    ║
-╚══════════════════════════════════════════════════════════════╝
-~~~
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"><img src="assets/profile-light.svg" width="100%" alt="ASCII portrait of Xinyu Fan. ThirdHand, FunJourney and ARX robotics projects at XJTLU."></picture>
+
+<p align="center"><a href="https://uiea-thirdhand.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thirdhand-dark.svg"><img src="assets/thirdhand-light.svg" width="32.9%" alt="ThirdHand"></picture></a><a href="https://www.linkedin.com/in/xinyu-fan-robotics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="32.9%" alt="LinkedIn"></picture></a><a href="mailto:Xinyu.Fan24@student.xjtlu.edu.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" width="32.9%" alt="Email"></picture></a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="79 contributions in the year ending 2026-12-13"></picture>
 
 ---
+
 # 👋 Hi, I'm Xinyu Fan
 
 ### 🤖 Robotics Engineer | 🦾 Product Builder | 🚀 Founder and Project Lead
