@@ -1,8 +1,6 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"><img src="assets/profile-light.svg" width="100%" alt="ASCII portrait of Xinyu Fan. ThirdHand, FunJourney and ARX robotics projects at XJTLU."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg"><img src="assets/profile-light.svg" width="100%" alt="Xinyu Fan at XJTLU. Machine learning, mechanical design, motion control and robot perception."></picture>
 
-<p align="center"><a href="https://uiea-thirdhand.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/thirdhand-dark.svg"><img src="assets/thirdhand-light.svg" width="32.9%" alt="ThirdHand"></picture></a><a href="https://www.linkedin.com/in/xinyu-fan-robotics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="32.9%" alt="LinkedIn"></picture></a><a href="mailto:Xinyu.Fan24@student.xjtlu.edu.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" width="32.9%" alt="Email"></picture></a></p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="79 contributions in the year ending 2026-12-13"></picture>
+<p align="center"><a href="mailto:Xinyu.Fan24@student.xjtlu.edu.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" width="32.9%" alt="Email"></picture></a><a href="https://www.linkedin.com/in/xinyu-fan-robotics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="32.9%" alt="LinkedIn"></picture></a><a href="https://www.youtube.com/@XinyuFanEngineering"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/youtube-dark.svg"><img src="assets/youtube-light.svg" width="32.9%" alt="YouTube"></picture></a></p>
 
 ---
 
